@@ -4,3 +4,5 @@ __pycache__/
 .gigaide/
 .idea/
 .env
+PD-AGNT-166.iml
+result.json
